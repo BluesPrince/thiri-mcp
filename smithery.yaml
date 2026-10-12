@@ -8,7 +8,7 @@ startCommand:
     properties:
       THIRI_API_KEY:
         type: string
-        description: "Your THIRI API key (starts with sk_live_). Obtain a free key at build.thiri.ai/developers"
+        description: "Your THIRI API key (starts with sk_live_). Obtain a free key at build.thiri.ai/keys"
   commandFunction: |-
     (config) => ({
       command: 'node',

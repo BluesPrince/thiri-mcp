@@ -51,6 +51,7 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "start": "node dist/index.js",
+    "test": "node wrapper-test.mjs",
     "test:composition": "node mcp-comp-test.mjs"
   },
   "dependencies": {

@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const server = spawn("node", [join(__dirname, "composition-server.mjs")], { stdio: ["pipe", "pipe", "pipe"] });
+const server = spawn(process.execPath, [join(__dirname, "composition-server.mjs")], { stdio: ["pipe", "pipe", "pipe"] });
 
 let buf = "";
 const pending = new Map();

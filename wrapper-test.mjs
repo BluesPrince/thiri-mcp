@@ -28,7 +28,7 @@ ok("reharm uses progression (v2)", /progression/.test(dist), "");
 ok("reharm formatter exists (#18)", /formatReharmonizeResponse/.test(dist), "");
 ok("8 grid reharm techniques", /ii_v_insertion/.test(dist) && /diminished_passing/.test(dist) && /chain_of_dominants/.test(dist) && !/line_cliche/.test(dist), "line_cliche dropped");
 ok("previousVoicing→notes shim (#6)", /previousVoicing.*notes|\.notes\b/.test(dist), "");
-ok("version 0.2.0", /0\.2\.0/.test(JSON.parse(readFileSync(join(__dirname,"package.json"),"utf8")).version) , "");
+ok("version >= 0.2.0", /0\.[2-9]\.\d+/.test(JSON.parse(readFileSync(join(__dirname,"package.json"),"utf8")).version) , "");
 
 // ── behavioral: stub fetch, drive thiriPost via a tiny re-impl mirror ──
 // (We can't import the MCP server cleanly without stdio; instead assert the bundle

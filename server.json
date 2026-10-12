@@ -27,7 +27,7 @@
       "environmentVariables": [
         {
           "name": "THIRI_API_KEY",
-          "description": "THIRI API key (sk_live_\u2026) \u2014 free at build.thiri.ai/developers",
+          "description": "THIRI API key (sk_live_\u2026) \u2014 free at build.thiri.ai/keys",
           "isRequired": true,
           "isSecret": true
         }
