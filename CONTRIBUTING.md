@@ -7,12 +7,20 @@ Thin MCP adapter over the THIRI Chord Intelligence API. See [AGENTS.md](./AGENTS
 ```bash
 npm ci                  # install pinned deps
 npm run build           # compile TypeScript (tsc) to dist/
-npx tsc --noEmit        # typecheck
-node wrapper-test.mjs   # unit-test the wrapper hardening logic (needs dist/)
+npm test                # verify all 14 wrapper & bundle hardening assertions
 node mcp-comp-test.mjs  # drive the composition server over stdio
 ```
 
-> Tests are pure-node scripts run directly (there is no `npm test` script). `wrapper-test.mjs` reads `dist/index.js`, so build first.
+## The 6 Core Operating Principles
+
+Every pull request and contribution must satisfy these six locked doctrine rules:
+
+1. **Deterministic Over Probabilistic:** Musical theory is computed mathematically from pitch-class sets over $\mathbb{Z}/12$. Zero chord hallucinations.
+2. **Glass-Box Verification:** Always return transparent, inspectable data structures, voice-leading scores, and structured error codes.
+3. **Musician-Verifiable Standards:** Voicings must respect physical playability and voice-leading smoothness; suspensions must survive.
+4. **Small, Metered, Honest:** No metered LLM API dependencies; clear boundary between personal noncommercial evaluation (PolyForm 1.0.0) and commercial deployment ($1,200/yr).
+5. **Trademark & Brand Integrity:** `THIRI` is a registered trademark; voice synthesis must always pronounce it phonetically as `"Theory"` (`/ˈθɪəri/`).
+6. **Finished Means Live:** Work is finished only when the build compiles, tests are green, and changes are verified in CI.
 
 ## Configuration
 
