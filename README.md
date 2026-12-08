@@ -42,6 +42,26 @@ That's it — no install, no config file. Builders: full install options (Claude
 | `reharmonize` | Progression reharmonization — 8 techniques: `tritone_sub`, `ii_v_insertion`, `modal_interchange`, `diminished_passing`, `secondary_dominant`, `chain_of_dominants`, `coltrane_changes`, `backdoor` (or `auto`) |
 | `conduct_band` | Natural-language band conduct → lanes + MIDI (hosted MCP v0.3+) |
 
+<details>
+<summary><strong>Preview all 5 call types</strong> (12-second captures synced to an 80 BPM lo-fi groove)</summary>
+
+#### `analyze_chord` — Roman numeral, borrowed function & scale options (`Dm7b5` in C)
+![THIRI MCP analyze_chord demo](./docs/demos/analyze-chord.gif)
+
+#### `resolve_chord` — Enharmonic spelling, MIDI & Hz (`C7sus4` & `Caug`)
+![THIRI MCP resolve_chord demo](./docs/demos/resolve-chord.gif)
+
+#### `generate_voicing` — Rootless voicings with chained voice-leading scores (`Cmaj7 → Dm7 → G7`)
+![THIRI MCP generate_voicing demo](./docs/demos/generate-voicing.gif)
+
+#### `reharmonize` — Before vs. After Coltrane changes & tritone substitution
+![THIRI MCP reharmonize demo](./docs/demos/reharmonize.gif)
+
+#### `conduct_band` — 4-piece neo-soul quartet arrangement (Rhodes, bass, drums, lead + MIDI)
+![THIRI MCP conduct_band demo](./docs/demos/conduct-band.gif)
+
+</details>
+
 > Runs on the **v2 grid engine** — correct sus chords, real triads, enharmonic spelling, all altered dominants — with request timeouts, quota reporting, and structured errors.
 
 ### Conductor & composition companions (Desktop only)
